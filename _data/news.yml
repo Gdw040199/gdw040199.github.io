@@ -1,3 +1,5 @@
+- date: "2026.12"
+  text: 'Our paper <a href="https://arxiv.org/abs/2609.32551">TRACE</a> has been accepted to ICLR 2027. Visit the <a href="https://visdyn.github.io/TRACE/">project page</a> for details.'
 - date: "2026.04"
   text: 'We released <a href="https://arxiv.org/abs/2604.11083">FlowCoMotion</a> on arXiv. Visit the <a href="https://visdyn.github.io/flowcomotion/">project page</a> for details.'
 - date: "2026.01"
