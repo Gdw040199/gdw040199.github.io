@@ -1,5 +1,10 @@
 - name: "Vision’s Last Exam (VLE)"
   role: "Contributor"
+  # Thumbnail of https://github.com/vision-last-exam/vision-last-exam/blob/main/media/overview.png
+  image: "/images/vision-last-exam.jpg"
+  image_width: 800
+  image_height: 459
+  image_alt: "Vision’s Last Exam overview showing examples from 12 benchmark domains"
   repository: "https://github.com/vision-last-exam/vision-last-exam"
   website: "https://vision-last-exam.github.io/"
   contributions: "https://github.com/vision-last-exam/vision-last-exam/pulls?q=is%3Apr+is%3Amerged+author%3AGdw040199"
