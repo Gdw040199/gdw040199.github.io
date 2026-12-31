@@ -1,0 +1,8 @@
+- name: "Vision’s Last Exam (VLE)"
+  role: "Contributor"
+  repository: "https://github.com/vision-last-exam/vision-last-exam"
+  website: "https://vision-last-exam.github.io/"
+  contributions: "https://github.com/vision-last-exam/vision-last-exam/pulls?q=is%3Apr+is%3Amerged+author%3AGdw040199"
+  summary: >-
+    A benchmark for visual perception, motion tracking, and reasoning in multimodal agents.
+    I built tools to flag potential answer leaks in prompts and check that reference answers still match samples after reordering.

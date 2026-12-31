@@ -72,6 +72,25 @@
       </table>
     </section>
 
+    {% if site.data.open_source.size > 0 %}
+    <section id="open-source" class="text-section" aria-labelledby="open-source-heading">
+      <h2 id="open-source-heading">Open Source</h2>
+      {% for project in site.data.open_source %}
+      <article class="open-source-project">
+        <header>
+          <h3><a href="{{ project.repository | escape }}">{{ project.name | escape }}</a></h3>
+          <em>{{ project.role | escape }}</em>
+        </header>
+        <p class="paper-links">
+          <a href="{{ project.website | escape }}">project page</a><span aria-hidden="true"> / </span>
+          <a href="{{ project.contributions | escape }}">my contributions</a>
+        </p>
+        <p class="paper-summary">{{ project.summary | escape }}</p>
+      </article>
+      {% endfor %}
+    </section>
+    {% endif %}
+
     <section class="text-section" aria-labelledby="news-heading">
       <h2 id="news-heading">News</h2>
       <ul class="news-list">

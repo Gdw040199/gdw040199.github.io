@@ -1,6 +1,6 @@
 # Dawei Guan's academic homepage
 
-基于 [Yiming Huang 的参考站源码](https://github.com/yh2371/yh2371.github.io) 制作的 Jekyll 个人主页，发布于 [gdw040199.github.io](https://gdw040199.github.io/)。页面依次为个人介绍、Research、News、Education 和 Acknowledgement。
+基于 [Yiming Huang 的参考站源码](https://github.com/yh2371/yh2371.github.io) 制作的 Jekyll 个人主页，发布于 [gdw040199.github.io](https://gdw040199.github.io/)。页面依次为个人介绍、Research、Open Source、News、Education 和 Acknowledgement。
 
 ## 修改内容
 
@@ -9,6 +9,7 @@
 | 姓名、邮箱、学术主页链接、头像、网站地址 | `_config.yml` |
 | 个人介绍 | `_includes/about.html` |
 | 论文及论文链接 | `_data/publications.yml` |
+| 开源项目、个人角色及贡献记录 | `_data/open_source.yml` |
 | 新闻 | `_data/news.yml` |
 | 教育经历 | `_data/education.yml` |
 | 致谢、页面结构 | `_layouts/default.html` |
